@@ -2,6 +2,9 @@ loc.env
 .env
 mapdragon-unified-creds.json
 config.yaml
+.bash_history_local
+.direnv
+.envrc
 
 # Database dumps hold real user emails and admin lists. Never commit them.
 backups/
