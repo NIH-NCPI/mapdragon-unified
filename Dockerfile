@@ -23,7 +23,7 @@ WORKDIR /app
 RUN git clone https://github.com/NIH-NCPI/map-dragon . && \
   git checkout $MAPDRAGON_COMMIT
 
-RUN echo "VITE_CLIENT_ID=$VITE_CLIENT_ID" > .env && \
+RUN echo "VITE_CLIENT_IDs=$VITE_CLIENT_ID" > .env && \
   echo "VITE_VOCAB_ENDPOINT=$VITE_VOCAB_ENDPOINT" >> .env && \
   echo "VITE_MAPDRAGON_VERSION=$VITE_MAPDRAGON_VERSION" >> .env && \
   echo "VITE_GH_VERSION=`git describe --tags`-$DEPLOY_ENV" >> .env
