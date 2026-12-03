@@ -66,5 +66,5 @@ EXPOSE $FLASK_PORT
 
 # Required for AWS connections
 RUN wget -P / https://truststore.pki.rds.amazonaws.com/global/global-bundle.pem
-CMD ["gunicorn", "-b", ":8080", "--timeout", "120", "src.locutus.app:create_app()"]
+CMD ["gunicorn", "-b", ":8080", "--timeout", "120", "src.locutus.app:create_apps()"]
 # CMD ["flask", "run"]
