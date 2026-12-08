@@ -102,7 +102,6 @@ services:
       # Back end verifies Google sign-in tokens against the same OAuth client
       # the front end is built with.
       GOOGLE_CLIENT_ID: ${VITE_CLIENT_ID}
-      VERSION: ${VERSION:-local}
       LOCUTUS_LOGLEVEL: ${LOCUTUS_LOGLEVEL:-INFO}
     depends_on:
       mongo:
