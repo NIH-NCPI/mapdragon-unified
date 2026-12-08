@@ -8,7 +8,7 @@ FROM node:22-alpine AS build
 # any particular build. The Map Dragon version must be provided here as
 # well so that it gets baked into the build.
 ARG MAPDRAGON_COMMIT="36eadcfa50b69f1ec857d82afc3b3b08f30e8988"
-ARG VITE_MAPDRAGON_VERSION="v2.4.1"
+ARG VITE_MAPDRAGON_VERSION="v2.4.1r1"
 
 ARG VITE_CLIENT_ID
 ARG VITE_VOCAB_ENDPOINT=/api
@@ -38,7 +38,7 @@ FROM python:3.13-alpine
 ARG FLASK_PORT=8080
 
 # V2.2.11
-ARG LOCUTUS_COMMIT="c50a96aa30c2c077fb66e6af2d9797643f11ab1c"
+ARG LOCUTUS_COMMIT="13d039170834a8cb015f754e385af5d90c81ca9c"
 ENV LOCUTUS_COMMIT=${LOCUTUS_COMMIT}
 
 
